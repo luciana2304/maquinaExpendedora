@@ -1,1 +1,2 @@
-print('Bienvenido')
+print('Bienvenidos')
+print('Lindo dia')
