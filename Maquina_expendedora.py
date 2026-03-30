@@ -8,7 +8,7 @@ stock = [2, 4, 5, 10, 3]
 while True:
     # mostrar menu
     print('              MENU             ')
-    for i in range(len(productos)):g
+    for i in range(len(productos)):
         print(f'Producto: {productos[i]} | Codigo: {codigos[i]} | Precio: {precios[i]} | Stock: {stock[i]}')
     
     codigo_ingresado = input('\n Ingrese el codigo del producto que desea o escriba "SALIR" para finalizar la interaccion: ').upper()
